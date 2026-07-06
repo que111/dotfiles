@@ -1,0 +1,29 @@
+general.import = [
+    #"themes/catppuccin/catppuccin-frappe.toml" 
+    "themes/themes/one_dark.toml",
+    #"themes/themes/tokyo_night_light.toml"
+]
+
+general.live_config_reload = true
+general.working_directory = "C:/Users/k/Desktop"
+window.startup_mode = "Maximized"
+window.dynamic_title = false
+font.size = 16
+#-------------------------
+#[font.normal]
+#family = "JetBrainsMono Nerd Font Mono"
+#style = "Bold"
+#-------------------------
+
+#-------------------------
+[font.normal]
+family = "RobotoMono Nerd Font Mono"
+style = "SemiBold"
+#-------------------------
+
+#family = "Cascadia Code"
+#family = "DM Mono"
+#family = "0xProto"
+#family = "Source Code Pro"
+
+#family = "MartianMono Nerd Font"
