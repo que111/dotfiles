@@ -8,6 +8,8 @@ vim.pack.add({
     "https://github.com/neovim/nvim-lspconfig",
     "https://github.com/mason-org/mason.nvim",
     "https://github.com/nvim-tree/nvim-web-devicons",
+    "https://github.com/kevinhwang91/promise-async",
+    "https://github.com/kevinhwang91/nvim-ufo",
 })
 
 require("nvim-web-devicons").setup()
@@ -67,3 +69,16 @@ require("mini.snippets").start_lsp_server({ match = false })
 require("treesitter")
 
 require("lsp")
+
+require("mini.pairs").setup()
+
+-- gcc: comment/uncomment current line
+require("mini.comment").setup()
+
+vim.o.foldcolumn = "1"
+vim.o.foldlevel = 99
+vim.o.foldlevelstart = 99
+vim.o.foldenable = true
+require("ufo").setup()
+vim.keymap.set("n", "zR", require("ufo").openAllFolds)
+vim.keymap.set("n", "zM", require("ufo").closeAllFolds)
