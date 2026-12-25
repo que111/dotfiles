@@ -17,8 +17,8 @@ font.size = 16
 
 #-------------------------
 [font.normal]
-family = "RobotoMono Nerd Font Mono"
-style = "SemiBold"
+family = "Maple Mono NF"
+style = "Regular"
 #-------------------------
 
 #family = "Cascadia Code"

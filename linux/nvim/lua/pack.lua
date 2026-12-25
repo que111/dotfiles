@@ -45,7 +45,19 @@ vim.keymap.set("n", "<leader>pf", function() require("mini.pick").builtin.files(
 vim.keymap.set("n", "<leader>ps", function() require("mini.pick").builtin.grep({ pattern = vim.fn.expand("<cwword>") }) end, { desc = "Searching word" })
 -- fuzzy searching thorugh the documentation
 vim.keymap.set("n", "<leader>vh", function() require("mini.pick").builtin.help() end, { desc = "Mini Help" })
-vim.keymap.set("n", "<leader>xx", function() require("mini.extra").pickers.diagnostic() end, { desc = "Mini Picker Diagnostics" })
+vim.keymap.set("n", "<leader>xx", function()
+    require("mini.extra").pickers.diagnostic({}, {
+        window = {
+            config = {
+                width = math.floor(vim.o.columns * 0.8),
+                height = math.floor(vim.o.lines * 0.7),
+            },
+        },
+    })
+end, { desc = "Mini Picker Diagnostics" })
+vim.keymap.set("n", "<leader>gd", function()
+    MiniExtra.pickers.lsp({ scope = "definition" })
+end, { desc = "Definitions" })
 
 require("mini.completion").setup({
     lsp_completion = {
